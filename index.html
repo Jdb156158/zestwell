@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Citrus Season · Zestwell</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <header>
+    <button id="home">Zestwell</button>
+    <button id="index">Index</button>
+    <button id="info">Info</button>
+    <label class="search">
+      <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg>
+      <input type="search" aria-label="Search prints" placeholder="Search…">
+      <kbd>⌘ K</kbd>
+    </label>
+    <button id="fullscreen" aria-label="Toggle fullscreen">
+      <svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+    </button>
+  </header>
+  <main id="gallery" aria-label="Citrus Season gallery">
+    <canvas aria-hidden="true"></canvas>
+    <div id="outer" class="wall"></div>
+    <div id="inner" class="wall"></div>
+    <div class="steps">
+      <button aria-label="Walk back" id="prev">←</button>
+      <button aria-label="Walk forward" id="next">→</button>
+    </div>
+    <div class="hero">
+      <div class="micro">You are walking past</div>
+      <h1>Citrus Season</h1>
+      <button id="enter" class="micro">Enter the collection →</button>
+    </div>
+    <div class="guide micro">
+      <span class="walking">Scroll or drag to walk round<br>Click a painting to look closer</span>
+      <span class="looking">Click the painting to open it<br>Esc or click away to step back</span>
+    </div>
+  </main>
+  <section id="collection" hidden>
+    <h2>Citrus Season</h2>
+    <div id="grid"></div>
+    <p id="empty" hidden>No matching prints.</p>
+  </section>
+  <nav class="micro" aria-label="View">
+    <button id="showGallery" aria-pressed="true">Gallery</button>
+    <button id="showList" aria-pressed="false">List</button>
+  </nav>
+  <dialog id="detail">
+    <button class="close" aria-label="Close print">×</button>
+    <div class="print"><div class="art"></div></div>
+    <article>
+      <div class="micro"></div>
+      <h2></h2>
+      <i></i>
+      <p></p>
+      <button class="return micro">← Back to collection</button>
+    </article>
+  </dialog>
+  <dialog id="about">
+    <button class="close" aria-label="Close">×</button>
+    <h2>Citrus Season</h2>
+    <p>Nine still lifes in lemon yellow, blush pink and cobalt blue.</p>
+    <p>Scroll, drag or use the arrow keys to walk. Select a painting to face it, then select it again to open the print. Press Esc to step back.</p>
+    <small>Local exhibition study · AI-generated illustrations and fictional artist credits.</small>
+  </dialog>
+</body>
+</html>
